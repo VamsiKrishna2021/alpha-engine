@@ -1,7 +1,7 @@
 {
-  "scan_date": "2026-11-28",
-  "scan_time": "03:00:31 ET",
-  "elapsed_minutes": 7.1,
+  "scan_date": "2026-11-30",
+  "scan_time": "02:15:40 ET",
+  "elapsed_minutes": 8.7,
   "universe_size": 6558,
   "prefiltered_size": 2044,
   "scanned_size": 2040,
@@ -39,8 +39,8 @@
     {
       "ticker": "DX-Y.NYB",
       "name": "US DOLLAR",
-      "value": 104.01,
-      "change_pct": 0.33
+      "value": 104.24,
+      "change_pct": 0.22
     },
     {
       "ticker": "GLD",
@@ -58,13 +58,13 @@
     "spy_vs_21ema": -1.11,
     "spy_vs_50ema": -2.74,
     "spy_vs_200ema": -1.0,
-    "ema21": 736.5262186500773,
-    "ema50": 748.8389591569004,
-    "ema200": 735.7114563397107,
+    "ema21": 736.5262186500779,
+    "ema50": 748.8389591631411,
+    "ema200": 735.7114566768272,
     "vix": 23.81,
     "breadth_pct_20d": 50.0,
     "roc_10d": -3.8,
-    "thrust_days_ago": 3,
+    "thrust_days_ago": 0,
     "components": {
       "ema_alignment": {
         "score": 10,
@@ -89,8 +89,8 @@
     }
   },
   "breadth": {
-    "date": "2026-11-28",
-    "day_of_week": "Saturday",
+    "date": "2026-11-30",
+    "day_of_week": "Monday",
     "adv": 1709,
     "dec": 331,
     "ad_ratio": 5.16,
@@ -111,19 +111,6 @@
     ]
   },
   "breadth_history": [
-    {
-      "date": "2026-11-12",
-      "day_of_week": "Thursday",
-      "adv": 916,
-      "dec": 1360,
-      "up4pct": 90,
-      "dn4pct": 225,
-      "pct_above_10d": 59.1,
-      "pct_above_20d": 61.9,
-      "pct_above_40d": 58.7,
-      "spy_close": NaN,
-      "spy_chg_pct": NaN
-    },
     {
       "date": "2026-11-13",
       "day_of_week": "Friday",
@@ -296,6 +283,19 @@
     {
       "date": "2026-11-28",
       "day_of_week": "Saturday",
+      "adv": 1709,
+      "dec": 331,
+      "up4pct": 337,
+      "dn4pct": 8,
+      "pct_above_10d": 72.1,
+      "pct_above_20d": 50.1,
+      "pct_above_40d": 50.9,
+      "spy_close": 728.32,
+      "spy_chg_pct": 1.62
+    },
+    {
+      "date": "2026-11-30",
+      "day_of_week": "Monday",
       "adv": 1709,
       "dec": 331,
       "up4pct": 337,
@@ -29262,7 +29262,7 @@
         "vcp": {
           "score": 10,
           "max": 10,
-          "detail": "Tight range \u2014 VCP signal (48.1% of avg)"
+          "detail": "Tight range \u2014 VCP signal (48.5% of avg)"
         },
         "liquidity": {
           "score": 15,
@@ -30640,55 +30640,6 @@
           "score": 15,
           "max": 15,
           "detail": "Excellent \u2014 institutional ($467M/day)"
-        },
-        "stage": {
-          "score": 20,
-          "max": 20,
-          "detail": "Uptrend \u2014 price > rising 150 SMA"
-        }
-      }
-    },
-    {
-      "ticker": "HZN",
-      "price": 81.37,
-      "change_pct": 0.0,
-      "score": 68,
-      "verdict": "WATCHLIST \u2014 WAIT FOR SETUP",
-      "verdict_class": "badge-yellow",
-      "criteria_passed": "6/7",
-      "stage": "Stage 2",
-      "rs_percentile": 75.2,
-      "avg_dollar_volume": 148.8,
-      "details": {
-        "52wk_high": {
-          "score": 10,
-          "max": 15,
-          "detail": "6.3% below 52WH"
-        },
-        "52wk_low": {
-          "score": 0,
-          "max": 15,
-          "detail": "Only 25% above 52WL"
-        },
-        "rel_strength": {
-          "score": 10,
-          "max": 15,
-          "detail": "RS Percentile: 75%"
-        },
-        "price_action": {
-          "score": 3,
-          "max": 10,
-          "detail": "Bearish but closing upper half"
-        },
-        "vcp": {
-          "score": 10,
-          "max": 10,
-          "detail": "Tight range \u2014 VCP signal (25.6% of avg)"
-        },
-        "liquidity": {
-          "score": 15,
-          "max": 15,
-          "detail": "Excellent \u2014 institutional ($137M/day)"
         },
         "stage": {
           "score": 20,
@@ -33139,6 +33090,55 @@
           "score": 15,
           "max": 15,
           "detail": "Excellent \u2014 institutional ($248M/day)"
+        },
+        "stage": {
+          "score": 20,
+          "max": 20,
+          "detail": "Uptrend \u2014 price > rising 150 SMA"
+        }
+      }
+    },
+    {
+      "ticker": "HZN",
+      "price": 81.37,
+      "change_pct": 0.0,
+      "score": 65,
+      "verdict": "WATCHLIST \u2014 WAIT FOR SETUP",
+      "verdict_class": "badge-yellow",
+      "criteria_passed": "5/7",
+      "stage": "Stage 2",
+      "rs_percentile": 75.2,
+      "avg_dollar_volume": 148.8,
+      "details": {
+        "52wk_high": {
+          "score": 10,
+          "max": 15,
+          "detail": "6.3% below 52WH"
+        },
+        "52wk_low": {
+          "score": 0,
+          "max": 15,
+          "detail": "Only 25% above 52WL"
+        },
+        "rel_strength": {
+          "score": 10,
+          "max": 15,
+          "detail": "RS Percentile: 75%"
+        },
+        "price_action": {
+          "score": 0,
+          "max": 10,
+          "detail": "Weak close (lower half)"
+        },
+        "vcp": {
+          "score": 10,
+          "max": 10,
+          "detail": "Tight range \u2014 VCP signal (44.0% of avg)"
+        },
+        "liquidity": {
+          "score": 15,
+          "max": 15,
+          "detail": "Excellent \u2014 institutional ($137M/day)"
         },
         "stage": {
           "score": 20,
@@ -37396,7 +37396,7 @@
         "vcp": {
           "score": 4,
           "max": 10,
-          "detail": "Slightly tight (90.9% of avg)"
+          "detail": "Slightly tight (91.1% of avg)"
         },
         "liquidity": {
           "score": 5,
@@ -37739,7 +37739,7 @@
         "vcp": {
           "score": 4,
           "max": 10,
-          "detail": "Slightly tight (89.1% of avg)"
+          "detail": "Slightly tight (84.5% of avg)"
         },
         "liquidity": {
           "score": 5,
