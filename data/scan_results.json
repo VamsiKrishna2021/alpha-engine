@@ -1,8 +1,8 @@
 {
-  "scan_date": "2026-12-12",
-  "scan_time": "10:47:39 ET",
-  "elapsed_minutes": 6.5,
-  "universe_size": 6510,
+  "scan_date": "2026-12-14",
+  "scan_time": "09:10:46 ET",
+  "elapsed_minutes": 6.7,
+  "universe_size": 6506,
   "prefiltered_size": 2174,
   "scanned_size": 2167,
   "macro_kpis": [
@@ -27,8 +27,8 @@
     {
       "ticker": "^VIX",
       "name": "VIX",
-      "value": 23.25,
-      "change_pct": -11.36
+      "value": 22.87,
+      "change_pct": -1.63
     },
     {
       "ticker": "^TNX",
@@ -39,8 +39,8 @@
     {
       "ticker": "DX-Y.NYB",
       "name": "US DOLLAR",
-      "value": 105.51,
-      "change_pct": -0.15
+      "value": 105.7,
+      "change_pct": 0.18
     },
     {
       "ticker": "GLD",
@@ -50,7 +50,7 @@
     }
   ],
   "regime": {
-    "regime_score": 28,
+    "regime_score": 22,
     "label": "CAPITAL PRESERVATION",
     "color": "#ef5350",
     "breakouts_likely": false,
@@ -58,13 +58,13 @@
     "spy_vs_21ema": -3.12,
     "spy_vs_50ema": -4.79,
     "spy_vs_200ema": -3.99,
-    "ema21": 728.0223066956513,
-    "ema50": 740.7993116644967,
-    "ema200": 734.5922622316984,
-    "vix": 23.25,
+    "ema21": 728.0223066956471,
+    "ema50": 740.7993116563989,
+    "ema200": 734.5922574306949,
+    "vix": 22.87,
     "breadth_pct_20d": 50.0,
     "roc_10d": -3.16,
-    "thrust_days_ago": 9,
+    "thrust_days_ago": null,
     "components": {
       "ema_alignment": {
         "score": 0,
@@ -83,14 +83,14 @@
         "weight": 0.15
       },
       "breadth_thrust": {
-        "score": 60,
+        "score": 20,
         "weight": 0.15
       }
     }
   },
   "breadth": {
-    "date": "2026-12-12",
-    "day_of_week": "Saturday",
+    "date": "2026-12-14",
+    "day_of_week": "Monday",
     "adv": 1125,
     "dec": 1042,
     "ad_ratio": 1.08,
@@ -105,19 +105,6 @@
     "flags": []
   },
   "breadth_history": [
-    {
-      "date": "2026-11-25",
-      "day_of_week": "Wednesday",
-      "adv": 1304,
-      "dec": 843,
-      "up4pct": 232,
-      "dn4pct": 253,
-      "pct_above_10d": 38.6,
-      "pct_above_20d": 33.4,
-      "pct_above_40d": 41.9,
-      "spy_close": 718.78,
-      "spy_chg_pct": -0.49
-    },
     {
       "date": "2026-11-26",
       "day_of_week": "Thursday",
@@ -290,6 +277,19 @@
     {
       "date": "2026-12-12",
       "day_of_week": "Saturday",
+      "adv": 1125,
+      "dec": 1042,
+      "up4pct": 164,
+      "dn4pct": 182,
+      "pct_above_10d": 22.2,
+      "pct_above_20d": 33.9,
+      "pct_above_40d": 34.7,
+      "spy_close": 705.29,
+      "spy_chg_pct": 0.25
+    },
+    {
+      "date": "2026-12-14",
+      "day_of_week": "Monday",
       "adv": 1125,
       "dec": 1042,
       "up4pct": 164,
